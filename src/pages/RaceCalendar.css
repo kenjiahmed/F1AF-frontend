@@ -1,0 +1,32 @@
+.race-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding-bottom: 40px;
+}
+
+.race-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.race-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  background-color: var(--color-bg-1);
+}
+
+.race-circuit {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.race-date {
+  font-weight: 600;
+  margin-top: 12px;
+}

@@ -1,0 +1,98 @@
+/* Shared column template for header + rows */
+:root {
+  --standings-cols: 64px 1.3fr 1fr 1.2fr 120px 90px 110px;
+  --row-h: 72px;
+}
+
+/* Container */
+.standings {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-card-border);
+  background: var(--color-surface);
+}
+
+/* Header and rows use the SAME grid template -> perfect alignment */
+.standings__row {
+  display: grid;
+  grid-template-columns: var(--standings-cols);
+  align-items: center;
+  min-height: var(--row-h);
+  padding: 0 var(--space-16);
+  border-bottom: 1px solid var(--color-card-border-inner);
+  position: relative;
+}
+
+.standings__row:last-child { border-bottom: none; }
+
+/* Header */
+.standings__row--head {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,.18),
+    rgba(0,0,0,.10)
+  );
+  backdrop-filter: blur(6px);
+  color: var(--color-gray-200);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Cells */
+.cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text);
+}
+
+/* Alignments per column */
+.cell--pos { justify-content: center; font-weight: 800; }
+.cell--driver { gap: 12px; }
+.cell--nat { gap: 10px; }
+.cell--team { gap: 10px; }
+.cell--pts, .cell--wins, .cell--pods { justify-content: flex-end; font-weight: 800; }
+
+/* Driver visuals */
+.drv__img {
+  width: 38px; height: 38px; border-radius: 50%;
+  object-fit: cover; border: 1px solid var(--color-card-border);
+}
+.drv__name { display: flex; gap: 6px; align-items: baseline; }
+.drv__first { color: var(--color-text-secondary); font-weight: 500; }
+.drv__last { text-transform: uppercase; font-weight: 800; }
+
+/* Small assets */
+.flag { width: 22px; height: 16px; object-fit: cover; border-radius: 2px; }
+.team__logo { width: 22px; height: 22px; object-fit: contain; }
+
+/* Row hover */
+.standings__row:not(.standings__row--head):hover {
+  background: rgba(255,255,255,.04);
+}
+
+/* Top 3 highlight bars */
+.top::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 6px; border-top-right-radius: 6px; border-bottom-right-radius: 6px;
+}
+.top--gold::before { background: linear-gradient(180deg,#B38F00,#FFD24A); }
+.top--silver::before { background: linear-gradient(180deg,#7F8C8D,#CDD6D8); }
+.top--bronze::before { background: linear-gradient(180deg,#6E3D1E,#C7925A); }
+
+/* Responsive trims (keep alignment by reducing columns) */
+@media (max-width: 1100px) {
+  :root { --standings-cols: 64px 1.6fr 0.9fr 1.1fr 100px 90px 100px; }
+}
+@media (max-width: 900px) {
+  /* Hide nationality column to preserve alignment; header and rows both follow */
+  :root { --standings-cols: 64px 1.6fr 1.1fr 100px 90px 100px; }
+  .cell--nat { display: none; }
+}
+@media (max-width: 720px) {
+  /* Hide wins to keep layout tight */
+  :root { --standings-cols: 64px 1.4fr 1.2fr 100px 100px; }
+  .cell--wins { display: none; }
+}

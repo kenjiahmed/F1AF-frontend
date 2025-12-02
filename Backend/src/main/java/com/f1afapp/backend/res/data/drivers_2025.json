@@ -1,0 +1,794 @@
+[
+  {
+    "id": 25,
+    "name": "Max Verstappen",
+    "abbreviation": "VER",
+    "image": "https://media.api-sports.io/formula-1/drivers/25.png",
+    "nationality": "Dutch",
+    "country": "Netherlands",
+    "birth": {
+      "date": "1997-09-30",
+      "place": "Hasselt, Belgium"
+    },
+    "number": 1,
+    "career": {
+      "grand_prix_entered": 229,
+      "world_titles": 4,
+      "podiums": 123,
+      "career_points": "3344.5",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2024,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2023,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2022,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2021,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2020,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2019,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2018,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2017,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2016,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2015,
+        "team": "Racing Bulls"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Yuki Tsunoda",
+    "abbreviation": "TSU",
+    "image": "https://media.api-sports.io/formula-1/drivers/82.png",
+    "nationality": "Japanese",
+    "country": "Japan",
+    "birth": {
+      "date": "2000-05-11",
+      "place": "Sagamihara, Japan"
+    },
+    "number": 22,
+    "career": {
+      "grand_prix_entered": 107,
+      "world_titles": 0,
+      "podiums": 0,
+      "career_points": "119",
+      "best_finish": 4
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Red Bull Racing"
+      },
+      {
+        "season": 2024,
+        "team": "Racing Bulls"
+      },
+      {
+        "season": 2023,
+        "team": "Racing Bulls"
+      },
+      {
+        "season": 2022,
+        "team": "Racing Bulls"
+      },
+      {
+        "season": 2021,
+        "team": "Racing Bulls"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Lewis Hamilton",
+    "abbreviation": "HAM",
+    "image": "https://media.api-sports.io/formula-1/drivers/20.png",
+    "nationality": "British",
+    "country": "United Kingdom",
+    "birth": {
+      "date": "1985-01-07",
+      "place": "Stevenage, England"
+    },
+    "number": 44,
+    "career": {
+      "grand_prix_entered": 376,
+      "world_titles": 7,
+      "podiums": 202,
+      "career_points": "5008.5",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2024,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2023,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2022,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2021,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2020,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2019,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2018,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2017,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2016,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2015,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2014,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2013,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2012,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2011,
+        "team": "McLaren Racing"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Charles Leclerc",
+    "abbreviation": "LEC",
+    "image": "https://media.api-sports.io/formula-1/drivers/34.png",
+    "nationality": "Monégasque",
+    "country": "Monaco",
+    "birth": {
+      "date": "1997-10-16",
+      "place": "Monte Carlo, Monaco"
+    },
+    "number": 16,
+    "career": {
+      "grand_prix_entered": 167,
+      "world_titles": 0,
+      "podiums": 50,
+      "career_points": "1640",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2024,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2023,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2022,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2021,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2020,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2019,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2018,
+        "team": "Sauber F1 Team"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Lando Norris",
+    "abbreviation": "NOR",
+    "image": "https://media.api-sports.io/formula-1/drivers/49.png",
+    "nationality": "British",
+    "country": "United Kingdom",
+    "birth": {
+      "date": "1999-11-13",
+      "place": "Bristol, England"
+    },
+    "number": 4,
+    "career": {
+      "grand_prix_entered": 148,
+      "world_titles": 0,
+      "podiums": 42,
+      "career_points": "1364",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2024,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2023,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2022,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2021,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2020,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2019,
+        "team": "McLaren Racing"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Oscar Piastri",
+    "abbreviation": "PIA",
+    "image": "https://media.api-sports.io/formula-1/drivers/97.png",
+    "nationality": "Australian",
+    "country": "Australia",
+    "birth": {
+      "date": "2001-04-06",
+      "place": "Melbourne, Victoria"
+    },
+    "number": 81,
+    "career": {
+      "grand_prix_entered": 66,
+      "world_titles": 0,
+      "podiums": 24,
+      "career_points": "745",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2024,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2023,
+        "team": "McLaren Racing"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "George Russell",
+    "abbreviation": "RUS",
+    "image": "https://media.api-sports.io/formula-1/drivers/51.png",
+    "nationality": "British",
+    "country": "United Kingdom",
+    "birth": {
+      "date": "1998-02-15",
+      "place": "King's Lynn, England"
+    },
+    "number": 63,
+    "career": {
+      "grand_prix_entered": 148,
+      "world_titles": 0,
+      "podiums": 23,
+      "career_points": "972",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2024,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2023,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2022,
+        "team": "Mercedes-AMG Petronas"
+      },
+      {
+        "season": 2021,
+        "team": "Williams F1 Team"
+      },
+      {
+        "season": 2020,
+        "team": "Williams F1 Team"
+      },
+      {
+        "season": 2019,
+        "team": "Williams F1 Team"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Andrea Kimi Antonelli",
+    "abbreviation": "ANT",
+    "image": "https://media.api-sports.io/formula-1/drivers/106.png",
+    "nationality": "Italian",
+    "country": "Italy",
+    "birth": {
+      "date": "2006-08-25",
+      "place": "Bologna, Italy"
+    },
+    "number": 12,
+    "career": {
+      "grand_prix_entered": 20,
+      "world_titles": 0,
+      "podiums": 1,
+      "career_points": "97",
+      "best_finish": 3
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Mercedes-AMG Petronas"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Fernando Alonso",
+    "abbreviation": "ALO",
+    "image": "https://media.api-sports.io/formula-1/drivers/4.png",
+    "nationality": "Spanish",
+    "country": "Spain",
+    "birth": {
+      "date": "1981-07-29",
+      "place": "Oviedo, Spain"
+    },
+    "number": 14,
+    "career": {
+      "grand_prix_entered": 423,
+      "world_titles": 2,
+      "podiums": 106,
+      "career_points": "2374",
+      "best_finish": 1
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2024,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2023,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2022,
+        "team": "Alpine F1 Team"
+      },
+      {
+        "season": 2021,
+        "team": "Alpine F1 Team"
+      },
+      {
+        "season": 2018,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2017,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2016,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2015,
+        "team": "McLaren Racing"
+      },
+      {
+        "season": 2014,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2013,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2012,
+        "team": "Scuderia Ferrari"
+      },
+      {
+        "season": 2011,
+        "team": "Scuderia Ferrari"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Lance Stroll",
+    "abbreviation": "STR",
+    "image": "https://media.api-sports.io/formula-1/drivers/31.png",
+    "nationality": "Canadian",
+    "country": "Canada",
+    "birth": {
+      "date": "1998-10-29",
+      "place": "Montreal, Canada"
+    },
+    "number": 18,
+    "career": {
+      "grand_prix_entered": 186,
+      "world_titles": 0,
+      "podiums": 3,
+      "career_points": "324",
+      "best_finish": 3
+    },
+    "teams_history": [
+      {
+        "season": 2025,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2024,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2023,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2022,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2021,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2020,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2019,
+        "team": "Aston Martin F1 Team"
+      },
+      {
+        "season": 2018,
+        "team": "Williams F1 Team"
+      },
+      {
+        "season": 2017,
+        "team": "Williams F1 Team"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Carlos Sainz",
+    "abbreviation": "SAI",
+    "image": "https://media.api-sports.io/formula-1/drivers/21.png",
+    "nationality": "Spanish",
+    "country": "Spain",
+    "birth": {
+      "date": "1994-09-01",
+      "place": "Madrid, Spain"
+    },
+    "number": 55,
+    "career": {
+      "grand_prix_entered": 226,
+      "world_titles": 0,
+      "podiums": 28,
+      "career_points": 1310.5,
+      "best_finish": 1
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Williams Racing" },
+      { "season": 2024, "team": "Scuderia Ferrari" },
+      { "season": 2023, "team": "Scuderia Ferrari" },
+      { "season": 2022, "team": "Scuderia Ferrari" },
+      { "season": 2021, "team": "Scuderia Ferrari" },
+      { "season": 2020, "team": "McLaren Racing" },
+      { "season": 2019, "team": "McLaren Racing" },
+      { "season": 2018, "team": "Renault F1 Team" },
+      { "season": 2017, "team": "Toro Rosso" }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Nico Hülkenberg",
+    "abbreviation": "HUL",
+    "image": "https://media.api-sports.io/formula-1/drivers/27.png",
+    "nationality": "German",
+    "country": "Germany",
+    "birth": {
+      "date": "1987-08-19",
+      "place": "Emmerich am Rhein, Germany"
+    },
+    "number": 27,
+    "career": {
+      "grand_prix_entered": 247,
+      "world_titles": 0,
+      "podiums": 1,
+      "career_points": 612,
+      "best_finish": 3
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Sauber F1 Team" },
+      { "season": 2024, "team": "Haas F1 Team" },
+      { "season": 2023, "team": "Haas F1 Team" },
+      { "season": 2020, "team": "Racing Point" },
+      { "season": 2019, "team": "Renault F1 Team" }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Esteban Ocon",
+    "abbreviation": "OCO",
+    "image": "https://media.api-sports.io/formula-1/drivers/54.png",
+    "nationality": "French",
+    "country": "France",
+    "birth": {
+      "date": "1996-09-17",
+      "place": "Évreux, France"
+    },
+    "number": 31,
+    "career": {
+      "grand_prix_entered": 176,
+      "world_titles": 0,
+      "podiums": 4,
+      "career_points": 475,
+      "best_finish": 1
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Haas F1 Team" },
+      { "season": 2024, "team": "Alpine F1 Team" },
+      { "season": 2023, "team": "Alpine F1 Team" },
+      { "season": 2022, "team": "Alpine F1 Team" },
+      { "season": 2021, "team": "Alpine F1 Team" },
+      { "season": 2020, "team": "Renault F1 Team" }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Pierre Gasly",
+    "abbreviation": "GAS",
+    "image": "https://media.api-sports.io/formula-1/drivers/52.png",
+    "nationality": "French",
+    "country": "France",
+    "birth": {
+      "date": "1996-02-07",
+      "place": "Rouen, France"
+    },
+    "number": 10,
+    "career": {
+      "grand_prix_entered": 173,
+      "world_titles": 0,
+      "podiums": 5,
+      "career_points": 456,
+      "best_finish": 1
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Alpine F1 Team" },
+      { "season": 2024, "team": "Alpine F1 Team" },
+      { "season": 2023, "team": "Alpine F1 Team" },
+      { "season": 2022, "team": "AlphaTauri" },
+      { "season": 2021, "team": "AlphaTauri" }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Alex Albon",
+    "abbreviation": "ALB",
+    "image": "https://media.api-sports.io/formula-1/drivers/60.png",
+    "nationality": "Thai",
+    "country": "Thailand",
+    "birth": {
+      "date": "1996-03-23",
+      "place": "London, England"
+    },
+    "number": 23,
+    "career": {
+      "grand_prix_entered": 124,
+      "world_titles": 0,
+      "podiums": 2,
+      "career_points": 313,
+      "best_finish": 3
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Williams Racing" },
+      { "season": 2024, "team": "Williams Racing" },
+      { "season": 2023, "team": "Williams Racing" },
+      { "season": 2020, "team": "Red Bull Racing" },
+      { "season": 2019, "team": "Red Bull Racing" }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Franco Colapinto",
+    "abbreviation": "COL",
+    "image": "https://media.api-sports.io/formula-1/drivers/105.png",
+    "nationality": "Argentinian",
+    "country": "Argentina",
+    "birth": {
+      "date": "2003-05-27",
+      "place": "Buenos Aires, Argentina"
+    },
+    "number": 43,
+    "career": {
+      "grand_prix_entered": 23,
+      "world_titles": 0,
+      "podiums": 0,
+      "career_points": 5,
+      "best_finish": 8
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Williams Racing" }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Gabriel Bortoleto",
+    "abbreviation": "BOR",
+    "image": "https://media.api-sports.io/formula-1/drivers/100.png",
+    "nationality": "Brazilian",
+    "country": "Brazil",
+    "birth": {
+      "date": "2004-10-14",
+      "place": "São Paulo, Brazil"
+    },
+    "number": 63,
+    "career": {
+      "grand_prix_entered": 20,
+      "world_titles": 0,
+      "podiums": 0,
+      "career_points": 19,
+      "best_finish": 6
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Sauber F1 Team" }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Oliver Bearman",
+    "abbreviation": "BEA",
+    "image": "https://media.api-sports.io/formula-1/drivers/98.png",
+    "nationality": "British",
+    "country": "United Kingdom",
+    "birth": {
+      "date": "2005-05-08",
+      "place": "Chelmsford, England"
+    },
+    "number": 87,
+    "career": {
+      "grand_prix_entered": 23,
+      "world_titles": 0,
+      "podiums": 0,
+      "career_points": 39,
+      "best_finish": 4
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Haas F1 Team" }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Liam Lawson",
+    "abbreviation": "LAW",
+    "image": "https://media.api-sports.io/formula-1/drivers/101.png",
+    "nationality": "New Zealander",
+    "country": "New Zealand",
+    "birth": {
+      "date": "2002-02-11",
+      "place": "Hastings, New Zealand"
+    },
+    "number": 30,
+    "career": {
+      "grand_prix_entered": 31,
+      "world_titles": 0,
+      "podiums": 0,
+      "career_points": 36,
+      "best_finish": 5
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Racing Bulls" },
+      { "season": 2023, "team": "AlphaTauri" }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Isack Hadjar",
+    "abbreviation": "HAD",
+    "image": "https://media.api-sports.io/formula-1/drivers/100.png",
+    "nationality": "French",
+    "country": "France",
+    "birth": {
+      "date": "2004-09-28",
+      "place": "Paris, France"
+    },
+    "number": 20,
+    "career": {
+      "grand_prix_entered": 19,
+      "world_titles": 0,
+      "podiums": 1,
+      "career_points": 39,
+      "best_finish": 3
+    },
+    "teams_history": [
+      { "season": 2025, "team": "Racing Bulls" }
+    ]
+  }
+]
